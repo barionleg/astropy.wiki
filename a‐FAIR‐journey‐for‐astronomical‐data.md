@@ -1,4 +1,4 @@
-Welcome to the a-FAIR-journey-for-astronomical-data wiki!
+[Welcome to the a-FAIR-journey-for-astronomical-data wiki!](https://github.com/barionleg/astropy/wiki/a%E2%80%90FAIR%E2%80%90journey%E2%80%90for%E2%80%90astronomical%E2%80%90data/)
 
 Aladin group Aibolem 🎯 🅱ÅR|ㅁჼ 
 
